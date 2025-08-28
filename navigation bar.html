@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: #222;
+      padding: 10px 20px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between; 
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+
+    .searching {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    #search-bar {
+      border-radius: 10px;
+      padding: 5px;
+    }
+    #btn {
+      border-radius: 1rem;
+      transition: background-color 0.1s;
+      padding: 5px 10px;
+    }
+    #btn:active {
+      background-color: lightcoral;
+    }
+
+    .endcontent {
+      display: flex;
+      gap: 15px;
+    }
+  </style>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Left side -->
+            <div class="nav-left">
+                <a href="" class="logo">
+                <img src="add-letter-royalty-mandala-shape-logo-add-brush-art-logo-add-logo-for-a-company-business-and-commercial-use-vector.jpg" alt="Logo">
+                </a>
+                <a href="">Home</a>
+            </div>
+
+            <!-- Middle -->
+            <div class="searching">
+                <input type="text" id="search-bar" placeholder="Search...">
+                <button id="btn" draggable="false">Search</button>
+            </div>
+
+            <!-- Right side -->
+            <div class="endcontent">
+                <a href="">Login</a>
+                <a href="">Signup</a>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
